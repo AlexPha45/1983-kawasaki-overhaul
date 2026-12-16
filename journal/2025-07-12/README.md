@@ -60,7 +60,7 @@ With the seat off I could see the coloured wires emerge under the rear loop.
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-07-12/10-brake-light-wiring.mp4"><img src="10-brake-light-wiring-poster.jpg" alt="Brake light wiring" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-07-12/10-brake-light-wiring.mp4)  ·  This silent walk-through follows the wires from beside the battery along the inner guard, under the rear bridge and out to the stop light.
+[Download MP4 · 18 s · 2.3 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-07-12/10-brake-light-wiring.mp4)  ·  This silent walk-through follows the wires from beside the battery along the inner guard, under the rear bridge and out to the stop light.
 
 ---
 

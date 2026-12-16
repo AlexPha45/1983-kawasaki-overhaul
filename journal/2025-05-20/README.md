@@ -38,25 +38,25 @@ From the left rear the short tail leaves the back wheel and belt drive in clear 
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/06-at-the-edge-of-the-lot.mp4"><img src="06-at-the-edge-of-the-lot-poster.jpg" alt="At the edge of the lot" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/06-at-the-edge-of-the-lot.mp4)  ·  The bike is across the lot near the tree line, with the low engine note clear on the recording.
+[Download MP4 · 15 s · 2.6 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/06-at-the-edge-of-the-lot.mp4)  ·  The bike is across the lot near the tree line, with the low engine note clear on the recording.
 
 ### 07 · Out and back
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/07-out-and-back.mp4"><img src="07-out-and-back-poster.jpg" alt="Out and back" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/07-out-and-back.mp4)  ·  The sound falls away across the lot until the birds come through, then builds again as the headlight returns.
+[Download MP4 · 25 s · 3.4 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/07-out-and-back.mp4)  ·  The sound falls away across the lot until the birds come through, then builds again as the headlight returns.
 
 ### 08 · Evening laps
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/08-evening-laps.mp4"><img src="08-evening-laps-poster.jpg" alt="Evening laps" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/08-evening-laps.mp4)  ·  A wider view follows the bike across the open pavement against the evening sky.
+[Download MP4 · 39 s · 4.0 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/08-evening-laps.mp4)  ·  A wider view follows the bike across the open pavement against the evening sky.
 
 ### 09 · Approaching headlight
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/09-approaching-headlight.mp4"><img src="09-approaching-headlight-poster.jpg" alt="Approaching headlight" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/09-approaching-headlight.mp4)  ·  The single headlight comes towards the camera as the engine note gets louder.
+[Download MP4 · 7 s · 0.8 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-05-20/09-approaching-headlight.mp4)  ·  The single headlight comes towards the camera as the engine note gets louder.
 
 ---
 

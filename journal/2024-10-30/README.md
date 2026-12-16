@@ -20,7 +20,7 @@ I centred the linkage between the two carburetors to compare the brass fittings 
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2024-10-30/03-inside-the-bowl.mp4"><img src="03-inside-the-bowl-poster.jpg" alt="Inside the bowl" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2024-10-30/03-inside-the-bowl.mp4)  ·  A brief close-up shows the float hinge and brass openings from below.
+[Download MP4 · 2 s · 0.2 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2024-10-30/03-inside-the-bowl.mp4)  ·  A brief close-up shows the float hinge and brass openings from below.
 
 ### 04 · Right carburetor
 

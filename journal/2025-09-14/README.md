@@ -26,7 +26,7 @@ I pointed to the smaller bolt above the axle to mark the spot I was examining.
 
 <a href="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-09-14/04-following-the-fork.mp4"><img src="04-following-the-fork-poster.jpg" alt="Following the fork" width="300"></a>
 
-[Watch clip · MP4](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-09-14/04-following-the-fork.mp4)  ·  The camera follows the fork down past the axle and ends on a dark spot on the floor.
+[Download MP4 · 6 s · 2.2 MB](https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/journal/2025-09-14/04-following-the-fork.mp4)  ·  The camera follows the fork down past the axle and ends on a dark spot on the floor.
 
 ### 05 · Seal lip
 
